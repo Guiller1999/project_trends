@@ -1,0 +1,6 @@
+pandas
+serpapi
+matplotlib
+seaborn
+dotenv
+pyarrow

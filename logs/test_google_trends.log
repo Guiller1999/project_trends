@@ -1,0 +1,6 @@
+2025-11-11 19:43:34,096 - Google Trends Logger (google_trends.py:34) - INFO - Consultando tendencias actuales vía SerpApi...
+2025-11-11 19:43:34,331 - Google Trends Logger (google_trends.py:59) - INFO - Se obtuvieron 12 tendencias actuales.
+2025-11-11 19:43:34,345 - Google Trends Logger (google_trends.py:75) - INFO - Datos guardados correctamente.
+2025-11-11 20:02:02,923 - Google Trends Logger (google_trends.py:34) - INFO - Consultando tendencias actuales vía SerpApi...
+2025-11-11 20:02:03,627 - Google Trends Logger (google_trends.py:59) - INFO - Se obtuvieron 12 tendencias actuales.
+2025-11-11 20:02:03,640 - Google Trends Logger (google_trends.py:75) - INFO - Datos guardados correctamente.
